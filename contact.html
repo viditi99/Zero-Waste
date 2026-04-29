@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us — ZeroWaste</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+ 
+  <!-- ===== HEADER ===== -->
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-icon">🌿</div>
+        <span>Zero<em>Waste</em></span>
+      </a>
+      <button class="nav-toggle" onclick="toggleNav()" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="problem.html">Problem</a></li>
+        <li><a href="solution.html">Solution</a></li>
+        <li><a href="donate.html" class="nav-cta">Donate Food</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+ 
+  <!-- ===== HERO SMALL ===== -->
+  <section class="hero-small">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a> / <span>Contact Us</span>
+      </div>
+      <h1>Get in Touch</h1>
+      <p>Have a question, partnership proposal, or just want to say hello? We'd love to hear from you.</p>
+    </div>
+  </section>
+ 
+  <!-- ===== CONTACT LAYOUT ===== -->
+  <section class="section">
+    <div class="container">
+      <div class="contact-layout">
+ 
+        <!-- Contact Info Cards -->
+        <div class="contact-info">
+          <div class="info-card">
+            <div class="i-icon">📧</div>
+            <div>
+              <h4>Email Us</h4>
+              <p>hello@zerowaste.org<br />support@zerowaste.org</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="i-icon">📞</div>
+            <div>
+              <h4>Call Us</h4>
+              <p>+91 98765 43210<br />Mon–Fri, 9am – 6pm IST</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="i-icon">📍</div>
+            <div>
+              <h4>Our Office</h4>
+              <p>Green Hub, Sector 22<br />Chandigarh, Punjab 160022</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="i-icon">🕐</div>
+            <div>
+              <h4>Response Time</h4>
+              <p>We respond to all messages<br />within 24–48 hours.</p>
+            </div>
+          </div>
+        </div>
+ 
+        <!-- Contact Form -->
+        <div class="form-card">
+          <h2 style="margin-bottom:0.25rem;">Send a Message</h2>
+          <p style="margin-bottom:2rem; color:var(--text-light); font-size:0.9rem;">We read every message personally and respond promptly.</p>
+ 
+          <form onsubmit="handleContact(event)">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-name">Your Name *</label>
+                <input type="text" id="contact-name" name="name" placeholder="e.g. Arjun Mehta" required />
+              </div>
+              <div class="form-group">
+                <label for="contact-email">Email Address *</label>
+                <input type="email" id="contact-email" name="email" placeholder="your@email.com" required />
+              </div>
+            </div>
+ 
+            <div class="form-group">
+              <label for="contact-subject">Subject</label>
+              <input type="text" id="contact-subject" name="subject" placeholder="e.g. Partnership enquiry, Volunteer interest…" />
+            </div>
+ 
+            <div class="form-group">
+              <label for="contact-reason">Reason for Contact</label>
+              <select id="contact-reason" name="reason">
+                <option value="" disabled selected>Select a topic…</option>
+                <option value="volunteer">Volunteer / Get Involved</option>
+                <option value="partner">Partnership / Organisation</option>
+                <option value="media">Media / Press Enquiry</option>
+                <option value="feedback">General Feedback</option>
+                <option value="support">Technical Support</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+ 
+            <div class="form-group">
+              <label for="contact-message">Your Message *</label>
+              <textarea id="contact-message" name="message" placeholder="Tell us how we can help, or share your ideas for reducing food waste in your community…" required></textarea>
+            </div>
+ 
+            <button type="submit" class="form-submit">✉️ Send Message</button>
+          </form>
+ 
+          <!-- Success Message -->
+          <div id="contact-success" style="display:none; margin-top:1.5rem; background:var(--green-50); border:1.5px solid var(--green-300); border-radius:var(--radius); padding:1.5rem; text-align:center;">
+            <div style="font-size:2.5rem; margin-bottom:0.75rem;">💌</div>
+            <h3 style="color:var(--green-800); margin-bottom:0.5rem;">Message Sent!</h3>
+            <p style="color:var(--green-700); margin:0; font-size:0.95rem;">Thank you for reaching out. We'll get back to you within 24–48 hours. In the meantime, feel free to explore our <a href="solution.html" style="color:var(--green-600);">solutions page</a>.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ===== FAQ STRIP ===== -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-label">Common Questions</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-sub">Quick answers to the most common things people ask us about.</p>
+      </div>
+      <div class="content-blocks">
+        <div class="content-block">
+          <div class="block-icon">🤔</div>
+          <h3>How can I volunteer?</h3>
+          <p>Fill out the contact form above with "Volunteer" as your reason. We have programmes for food pickup drivers, event organisers, and awareness educators across many cities.</p>
+        </div>
+        <div class="content-block">
+          <div class="block-icon">🏢</div>
+          <h3>Can organisations partner with you?</h3>
+          <p>Absolutely! We work with restaurants, grocery chains, NGOs, schools, and corporations. Send us a partnership enquiry and we'll set up a call.</p>
+        </div>
+        <div class="content-block">
+          <div class="block-icon">📍</div>
+          <h3>Which cities do you operate in?</h3>
+          <p>We currently serve Chandigarh, Delhi, Mumbai, Bengaluru, and Pune. We're expanding rapidly — contact us to bring ZeroWaste to your city.</p>
+        </div>
+        <div class="content-block">
+          <div class="block-icon">🔒</div>
+          <h3>Is my data secure?</h3>
+          <p>Yes. We follow strict data privacy practices and never share your personal information with third parties without your explicit consent.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo-text">Zero<em>Waste</em></div>
+          <p>A community-driven initiative to eliminate food waste through awareness, technology, and collective action. Together, we can build a sustainable food future.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-btn">🐦</a>
+            <a href="#" class="social-btn">📘</a>
+            <a href="#" class="social-btn">📸</a>
+            <a href="#" class="social-btn">▶️</a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="problem.html">The Problem</a></li>
+            <li><a href="solution.html">Solutions & AI</a></li>
+            <li><a href="donate.html">Donate Food</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 ZeroWaste Initiative. All rights reserved.</span>
+        <span>Built with 💚 for a sustainable planet · <a href="contact.html">Contact</a></span>
+      </div>
+    </div>
+  </footer>
+ 
+  <script>
+    function toggleNav() {
+      document.getElementById('navLinks').classList.toggle('open');
+    }
+    function handleContact(e) {
+      e.preventDefault();
+      document.getElementById('contact-success').style.display = 'block';
+      e.target.style.display = 'none';
+      document.getElementById('contact-success').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  </script>
+</body>
+</html>
